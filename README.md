@@ -29,7 +29,7 @@ Frameworks, templates, and governance approaches designed to support the respons
 
 **University of Miami**
 Master of Science, Systems & Engineering Management
-Expected Spring 2028
+Expected Fall 2027
 
 ## Technical Skills
 
